@@ -1,0 +1,62 @@
+<RCC>
+    <qresource prefix="/">
+        <file>planet_background.png</file>
+        <file>robot_wake.png</file>
+        <file>robot_run.png</file>
+        <file>robot_attack.png</file>
+        <file>spaceman_movement.png</file>
+        <file>spaceship_1.png</file>
+        <file>spaceship_2.png</file>
+        <file>spaceship_3.png</file>
+        <file>spaceship_4.png</file>
+        <file>spaceship_5.png</file>
+        <file>spaceship_6.png</file>
+        <file>forest_background.png</file>
+        <file>door.png</file>
+        <file>roulette.png</file>
+        <file>door_open.png</file>
+        <file>Starry Peaks.png</file>
+        <file>spr_meteor_small.png</file>
+        <file>explosion.png</file>
+        <file>armor.png</file>
+        <file>Hidden Desert.png</file>
+        <file>flaming_meteor.png</file>
+        <file>spacestation.jpg</file>
+        <file>spacestation.png</file>
+        <file>rouletteScreen.png</file>
+        <file>spin_button.png</file>
+        <file>BackGround.png</file>
+        <file>Moon.png</file>
+        <file>spaceStationMap.png</file>
+        <file>damaged and death.png</file>
+        <file>attack 2.png</file>
+        <file>Run.png</file>
+        <file>Dusty Moon.png</file>
+        <file>scrap.png</file>
+        <file>Mars.png</file>
+        <file>Misty Rocks.png</file>
+        <file>damaged and death white.png</file>
+        <file>robot_run_white.png</file>
+        <file>robot_attack_white.png</file>
+        <file>robot_wake_white.png</file>
+        <file>Jupiter.png</file>
+        <file>spacebase.png</file>
+        <file>hallway.png</file>
+        <file>classroom.png</file>
+        <file>libro1.png</file>
+        <file>libro2.png</file>
+        <file>planta.png</file>
+        <file>kant_idle.png</file>
+        <file>solarsystem.png</file>
+        <file>laboratorio.png</file>
+        <file>scrap1.png</file>
+        <file>scrap2.png</file>
+        <file>scrap3.png</file>
+        <file>scrap4.png</file>
+        <file>descartes_idle.png</file>
+        <file>mesaAnalisis.png</file>
+        <file>mesaEnumeracion.png</file>
+        <file>mesaEvidencia.png</file>
+        <file>mesaSintesis.png</file>
+    </qresource>
+</RCC>
